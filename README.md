@@ -9,6 +9,6 @@
 ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yamako76&theme=vue)
 
 <!--START_SECTION:lapras-card-->
-<p ><a href="https://lapras.com/public/OOB99C4" target="_blank" rel="noopener noreferrer"><img alt="OOB99C4のLAPRASでのスコアは次の通りです: エンジニアリング: 3.11 / 5.0, ビジネス: 2.85 / 5.0, インフルエンス: 2.44 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.11&b=2.85&i=2.44&b1=%2334495e&b2=%2341b883&i1=%2341b883&i2=%239effd3&l=ja" width="400" ></a>  
-Last Updated on 12/25/2026, 11:04:06 AM</p>
+<p ><a href="https://lapras.com/public/OOB99C4" target="_blank" rel="noopener noreferrer"><img alt="OOB99C4のLAPRASでのスコアは次の通りです: エンジニアリング: 3.12 / 5.0, ビジネス: 2.85 / 5.0, インフルエンス: 2.44 / 5.0." src="https://lapras-card-generator.vercel.app/api/svg?e=3.12&b=2.85&i=2.44&b1=%2334495e&b2=%2341b883&i1=%2341b883&i2=%239effd3&l=ja" width="400" ></a>  
+Last Updated on 12/26/2026, 10:35:54 AM</p>
 <!--END_SECTION:lapras-card-->
